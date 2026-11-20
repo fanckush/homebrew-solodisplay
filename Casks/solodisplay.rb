@@ -4,8 +4,8 @@
 # Casks/solodisplay.rb, not in the main app repo. It is kept here as the source of
 # truth. The Release workflow bumps the copy in the tap.
 cask "solodisplay" do
-  version "0.11.0"
-  sha256 "ab96574ff0a94e115fba96a5b562ec0d49e7dd7609436735691da611a5eb594a"
+  version "0.11.1"
+  sha256 "ad9c2af83ccbd0553ac1a6903891a5eab876a7d7929033a39d51bef16478224b"
 
   url "https://github.com/fanckush/SoloDisplay/releases/download/v#{version}/SoloDisplay-#{version}.zip"
   name "SoloDisplay"
